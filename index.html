@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amrita | AI Portfolio</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    color: #263345;
+    margin: 0;
+    line-height: 1.7;
+}
+
+header {
+    background: #17324d;
+    color: white;
+    padding: 45px 24px;
+}
+
+header div, main {
+    max-width: 1000px;
+    margin: auto;
+}
+
+main {
+    padding: 25px 20px;
+}
+
+h1 { margin: 0; font-size: 34px; }
+
+h2 { color: #17324d; }
+
+h3 { margin-top: 0; color: #245c75; }
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.project {
+    background: white;
+    padding: 24px;
+    border: 1px solid #dce3ea;
+    border-radius: 8px;
+}
+
+footer {
+    text-align: center;
+    background: #17324d;
+    color: white;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div>
+    <h1>Amrita Bhandari Chhetri</h1>
+    <p>MSc Economics and Business Administration –
+    Accounting and Finance</p>
+    <p>University of Southern Denmark</p>
+</div>
+</header>
+
+<main>
+
+<h2>About My Portfolio</h2>
+
+<p>This portfolio presents my work with artificial intelligence
+during the AI in Accounting and Business course. My projects
+explore practical AI applications, financial research,
+reliability and limitations of language models.</p>
+
+<h2>Assignment 1</h2>
+<div class="projects">
+<article class="project">
+<h3>Pokémon Evolution Website</h3>
+<p>A website that helps users decide whether to evolve a Pokémon using the supplied dataset.</p>
+<p><a href="https://amritabhandari0123-collab.github.io/pokemon-evolution-checker-1/" target="_blank" rel="noopener">Live website</a></p>
+<p><a href="https://github.com/amritabhandari0123-collab/pokemon-evolution-checker" target="_blank" rel="noopener">GitHub repository</a></p>
+</article>
+<article class="project">
+<h3>P-Card Audit Analysis</h3>
+<p>Used SQL to investigate purchasing card compliance. Identified 33 transactions above the $5,000 limit and 4,924 transaction records matching potential duplicate-payment criteria. These require further audit investigation and do not establish fraud.</p>
+</article>
+<article class="project">
+<h3>Invoice Extraction</h3>
+<p>Compared four extraction methods using 50 invoices and their reference data. The higher-cost LLM achieved 67.26% overall field accuracy.</p>
+</article>
+<article class="project">
+<h3>Company Policy Assistant</h3>
+<p>Developed a policy question-answering application comparing rules-based search, an LLM without retrieval and an LLM with a vector index. Also tested a Slack bot.</p>
+<p><a href="https://companypolicyassistant-hjhhnj8kwmzjtr4yf6prre.streamlit.app/" target="_blank" rel="noopener">Live application</a></p>
+<p><a href="https://github.com/amritabhandari0123-collab/Company_Policy_Assistant" target="_blank" rel="noopener">GitHub repository</a></p>
+</article>
+<article class="project">
+<h3>Annual Report Fanciness</h3>
+<p>Analysed 40 selected companies using Gemini-based visual fanciness ratings and OLS regression. The estimated coefficient was positive, approximately DKK 3.09 billion per score point, but statistically insignificant (p = 0.4621). The selected sample limits generalisation.</p>
+</article>
+<article class="project">
+<h3>Machine Learning – Sheep Counting</h3>
+<p>Compared an LLM, a Python image-processing script and CountThings. CountThings returned 2,882 detections, which required further audit verification.</p>
+</article>
+<article class="project">
+<h3>Machine Learning – Shelf Monitoring</h3>
+<p>Compared Gemini and Roboflow using seven retail shelf photographs. The models returned 30 and 10 potential shelf-gap detections respectively.</p>
+</article>
+<article class="project">
+<h3>Machine Learning – Hotel Overbooking</h3>
+<p>Compared three cancellation-prediction models in Orange Data Mining. Random Forest achieved 81.1% cross-validation accuracy. Created an Excel dashboard for 200 future reservations.</p>
+</article>
+</div>
+<h2>Assignment 2</h2>
+<div class="projects">
+<article class="project">
+<h3>ExamStudio</h3>
+<p>Created an examination practice website for Data Analytics in Accounting. Added Review My Weak Skills, a feature that identifies areas requiring further revision.</p>
+<p><a href="https://amritabhandari0123-collab.github.io/ExamStudio_Project/" target="_blank" rel="noopener">Live website</a></p>
+<p><a href="https://github.com/amritabhandari0123-collab/ExamStudio_Project" target="_blank" rel="noopener">GitHub repository</a></p>
+</article>
+<article class="project">
+<h3>Workflows – Customer Experience Report</h3>
+<p>Developed a reusable quantitative and sentiment analysis workflow with AGENTS.md, skills and HTML reports. Analysed 354 August reviews and 30 September reviews. Average ratings increased from 4.155 to 4.633, while negative reviews decreased by 10 percentage points.</p>
+</article>
+<article class="project">
+<h3>Workflows – Teach the Assistant</h3>
+<p>Developed a customer support workflow for first-time visitors to Nepal. Used a knowledge base, Google Forms and a human approval process. Five incorrect knowledge-base entries were corrected through documented updates.</p>
+</article>
+<article class="project">
+<h3>Build-A-Case</h3>
+<p>Designed a financial statement extraction case comparing PyMuPDF and pdfplumber. The methods achieved 94.29% and 82.86% accuracy respectively on the tested annual reports.</p>
+</article>
+<article class="project">
+<h3>Build-A-LLM</h3>
+<p>Explored tokenization, model training, instruction-following, hallucinations and tool use. Trained a small transformer locally for 60 seconds, completing 7,502 training steps. Training loss decreased from 7.6647 to 0.1027, although this does not establish generalisation.</p>
+<p><a href="https://github.com/amritabhandari0123-collab/Build-A-LLM" target="_blank" rel="noopener">GitHub repository</a></p>
+</article>
+</div>
+<h2>Assignment 3</h2>
+<div class="projects">
+<article class="project">
+<h3>Sycophancy</h3>
+<p>Completed four subcases examining AI sycophancy, problematic action endorsement, insecure reporting and researcher persona effects. Mimicry decreased from 60% to 6.67% under the tested moderator. The action endorsement rate was 38.71% among explicit judgments. Reviewer access did not improve full disclosure, and the two opposing researcher personas produced similar statistically insignificant estimates.</p>
+</article>
+<article class="project">
+<h3>Trendslop</h3>
+<p>Tested AI recommendations in business strategy and management accounting. ABC was recommended in 19 of 20 baseline cases. The original findings were partially supported.</p>
+</article>
+<article class="project">
+<h3>Build-A-Replication</h3>
+<p>Replicated Lost in the Middle using a local language model. Accuracy was 100% at the beginning, 100% in the middle and 93.33% at the end. The original finding was not supported in this small experiment.</p>
+</article>
+<article class="project">
+<h3>Simulation</h3>
+<p>Developed website-based and Codex-based AI interview simulations providing progressively challenging questions and feedback.</p>
+<p><a href="https://amritabhandari0123-collab.github.io/Simulation_Website/" target="_blank" rel="noopener">Live website</a></p>
+<p><a href="https://github.com/amritabhandari0123-collab/project" target="_blank" rel="noopener">GitHub repository</a></p>
+</article>
+<article class="project">
+<h3>Self-Defined Case – Project Proposal</h3>
+<p>Proposed an experiment comparing standard and structured AI prompting for financial ratio calculations. Independent Excel calculations will provide the benchmark. The focus is prompting accuracy, rather than repeating the earlier PDF extraction experiment.</p>
+</article>
+<article class="project">
+<h3>AI Portfolio</h3>
+<p>Created this website to document my AI-assisted projects, their purpose, findings and practical applications.</p>
+</article>
+</div>
+<h2>Other AI-Assisted Coursework</h2>
+<div class="projects">
+<article class="project">
+<h3>Excel Data Analytics</h3>
+<p>Completed Excel-based coursework involving PwC, ETL, IntegrateCo payroll analysis and restaurant regression analysis.</p>
+</article>
+<article class="project">
+<h3>SQL Data Analytics</h3>
+<p>Worked with SQL queries and relational databases through PwC and CS50 exercises.</p>
+</article>
+<article class="project">
+<h3>CoffeeGo – Power BI</h3>
+<p>Worked on business dashboards covering sales, employee performance and financial statement analysis.</p>
+</article>
+<article class="project">
+<h3>Museum Visitor Analysis</h3>
+<p>Investigated booked but not visited tickets using Excel, including a comparison of 2024 and 2025.</p>
+</article>
+</div>
+<h2>Reflection</h2>
+
+<p>These projects helped me understand how AI can support
+accounting, finance and business research, while highlighting
+the importance of independent verification and critical
+evaluation of AI-generated information.</p>
+
+</main>
+
+<footer>
+Amrita Bhandari Chhetri | AI Portfolio 2026
+</footer>
+
+</body>
+</html>
